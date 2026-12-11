@@ -6,7 +6,7 @@ Ngày: 11/12/2026. Thay thế thiết kế toàn website trước đó.
 
 Clone đúng ba trang được cung cấp: **home, menu, contact**. Dùng **Next.js + React**, giữ giao diện, nội dung, ảnh, font và hiệu ứng nguồn. Đổi thương hiệu thành **Vân Anh Cake**, tạo logo bằng **ImageGen**. **Không có giỏ hàng**.
 
-Lượt này chỉ cập nhật kế hoạch, chưa triển khai ứng dụng hoặc sinh ảnh.
+Người dùng đã duyệt triển khai theo thiết kế này. Ứng dụng và logo đã được tạo; kết quả và giới hạn đối chiếu ghi tại `docs/migration/verification.md`.
 
 ## Nguồn chuẩn đã kiểm tra
 

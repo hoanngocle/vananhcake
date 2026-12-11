@@ -4,10 +4,10 @@ import Footer from '@/components/layout/Footer';
 import { siteConfig } from '@/lib/site-config';
 
 export const metadata: Metadata = {
-  title: { default: 'Vân Anh Cake — Tiệm bánh Pháp dịu dàng', template: '%s | Vân Anh Cake' },
-  description: 'Vân Anh Cake — Cuộc dạo chơi cùng hương vị và màu sắc. Khám phá các loại bánh Pháp tươi ngon hàng ngày.',
-  icons: { icon: '/brand/favicon.png', apple: '/brand/favicon.png' },
-  openGraph: { title: siteConfig.name, description: 'Tiệm bánh Pháp dịu dàng', locale: 'vi_VN', type: 'website' },
+  title: { default: siteConfig.name, template: `%s | ${siteConfig.name}` },
+  description: `${siteConfig.name} — Khám phá thực đơn và liên hệ với chúng tôi.`,
+  icons: { icon: siteConfig.favicon, apple: siteConfig.favicon },
+  openGraph: { title: siteConfig.name, description: 'Khám phá thực đơn và liên hệ với chúng tôi.', locale: 'vi_VN', type: 'website' },
 };
 const sheets = ['fonts','animate','owl.carousel.min','owl.theme.default.min','ionicons.min','flaticon','icomoon','nav','style','styles','compatibility'];
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

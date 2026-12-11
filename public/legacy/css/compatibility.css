@@ -39,6 +39,8 @@ main { display: block; }
 .block-27 .disabled span { color: #9c9c9c; cursor: not-allowed; }
 .menu-availability-note { max-width: 600px; margin: 16px auto 0; font-size: 14px; }
 .contact-form { width: 100%; scroll-margin-top: 100px; }
+.contact-fields { min-width: 0; margin: 0; padding: 0; border: 0; width: 100%; }
+.product-category .category-current { background: #e26968; color: #fff; }
 .form-control[aria-invalid='true'] { border-color: #b03939 !important; }
 .field-error { color: #a42d2d; font-size: 14px; margin: 5px 0 0; }
 .form-notice { font-size: 15px; color: #6c4b29; border-left: 3px solid #fac623; padding-left: 12px; }

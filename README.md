@@ -1,4 +1,4 @@
-# Vân Anh Cake
+# Quán Cậu Nem
 
 Website Next.js + React + TypeScript, clone giao diện từ ba bản HTML người dùng cung cấp. Chỉ có:
 
@@ -27,17 +27,19 @@ npm.cmd run build
 npm.cmd start
 ```
 
+Khi server đang chạy, `npm.cmd run verify:http` kiểm tra HTML trước hydration, query Menu và route ngoài phạm vi. Có thể đặt `PREVIEW_URL` nếu dùng port khác.
+
 Dừng dev server trước khi chạy production server cùng port.
 
 ## Sửa nội dung và nhận diện
 
 - `data/source.json`: chữ, ảnh, giá, banner và đánh giá trích từ HTML nguồn. Đây là dữ liệu tĩnh; không gọi website cũ lúc chạy.
 - `lib/site-config.ts`: tên thương hiệu, link ba trang, địa chỉ, điện thoại, email, social và Google Maps.
-- `public/brand/logo.png`: logo PNG nền trong suốt được tạo bằng ImageGen cho Vân Anh Cake. `favicon.png` dùng cùng ảnh logo.
+- `public/brand/logo.png`: logo Quán Cậu Nem nền trong suốt được tạo bằng ImageGen, có biểu tượng nem rán. `favicon.png` dùng cùng ảnh logo; URL có phiên bản mới để tránh cache logo cũ. [Prompt và thông tin tạo logo](docs/branding/quan-cau-nem.md).
 - `public/legacy/css/compatibility.css`: các điều chỉnh React/responsive; CSS gốc được giữ riêng và nạp đúng thứ tự trong `app/layout.tsx`.
 - `components/`: các phần giao diện/hiệu ứng, không có jQuery. Hero và đánh giá tự chạy mỗi 5 giây; giảm chuyển động theo thiết lập hệ thống.
 
-Địa chỉ, điện thoại, email, mạng xã hội và vị trí Maps đang giữ theo bản nguồn để đối chiếu. Thay các trường trong `site-config.ts` bằng dữ liệu Vân Anh Cake trước khi công khai.
+Địa chỉ, điện thoại, email, mạng xã hội và vị trí Maps đang giữ theo bản nguồn để đối chiếu. Thay các trường trong `site-config.ts` bằng dữ liệu Quán Cậu Nem trước khi công khai.
 
 ## Giới hạn theo nguồn đã cung cấp
 
@@ -45,7 +47,7 @@ Dừng dev server trước khi chạy production server cùng port.
 
 Form liên hệ kiểm tra trường bắt buộc/email/điện thoại. Nội dung nhập được giữ trên form, nhưng **không gửi đi** và không hiện thông báo thành công giả. Muốn gửi thật cần bổ sung dịch vụ riêng; bản này không lưu nội dung xuống server/database.
 
-Khuyến mại trong bản nguồn kết thúc 29/08/2024; giữ nguyên thông tin và nhãn hết hạn. Giá ưu đãi nguồn có số lớn hơn giá gốc cũng được giữ nguyên, không tự sửa dữ liệu.
+Theo yêu cầu cập nhật, thời gian khuyến mại hiển thị từ **01/12/2026 đến 31/12/2026**, trong `components/home/Promotion.tsx`. Nhãn hết hạn cũ đã được bỏ. Giá ưu đãi nguồn có số lớn hơn giá gốc vẫn được giữ nguyên.
 
 ## Nguồn và chuẩn hóa tài nguyên
 

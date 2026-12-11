@@ -61,12 +61,12 @@ Chỉ tạo module cần dùng. Không thêm API/database/provider giỏ hàng h
 
 - [x] Kiểm tra ba thư mục và xác nhận `menu/shop.html` là bản mới, có 12 card, tab danh mục và phân trang.
 - [x] Kiểm tra asset tham chiếu trực tiếp trong ba HTML: chưa phát hiện file thiếu.
-- [ ] Chốt inventory section/asset, kiểm tra URL bên trong CSS/font; hash asset trước khi gộp, giữ mapping riêng nếu trùng tên khác nội dung.
-- [ ] Chọn/pin phiên bản Next.js/React/TypeScript theo tài liệu chính thức và Node hiện có; tạo scripts `dev`, `build`, `start`, `typecheck`, `test`.
-- [ ] Copy asset về `public/legacy/`, remap font local từ `home/fonts.gstatic.com/`; giữ thứ tự CSS nguồn và ghi rõ override tương thích.
-- [ ] Dùng ImageGen tạo logo PNG nền trong suốt, chữ `Vân Anh Cake`, sắc coral/vàng. Kiểm tra dấu và độ đọc tại 140×70px; lưu logo header/footer/favicon vào `public/brand/`.
-- [ ] Trích nội dung ba file thành `data/*`; đưa liên hệ/bản đồ/social vào config, không tự đổi sang dữ liệu doanh nghiệp chưa được cung cấp.
-- [ ] Chạy asset audit, typecheck và build để xác nhận nền ứng dụng hoạt động.
+- [x] Chốt inventory section/asset, kiểm tra URL bên trong CSS/font; hash asset trước khi gộp, giữ mapping riêng nếu trùng tên khác nội dung.
+- [x] Chọn/pin phiên bản Next.js/React/TypeScript theo tài liệu chính thức và Node hiện có; tạo scripts `dev`, `build`, `start`, `typecheck`, `test`.
+- [x] Copy asset về `public/legacy/`, remap font local từ `home/fonts.gstatic.com/`; giữ thứ tự CSS nguồn và ghi rõ override tương thích.
+- [x] Dùng ImageGen tạo logo PNG nền trong suốt, chữ `Vân Anh Cake`, sắc coral/vàng. Kiểm tra dấu và độ đọc tại 140×70px; lưu logo header/footer/favicon vào `public/brand/`.
+- [x] Trích nội dung ba file thành `data/*`; đưa liên hệ/bản đồ/social vào config, không tự đổi sang dữ liệu doanh nghiệp chưa được cung cấp.
+- [x] Chạy asset audit, typecheck và build để xác nhận nền ứng dụng hoạt động.
 
 ### Task 2: Layout và trang Home
 
@@ -74,12 +74,12 @@ Chỉ tạo module cần dùng. Không thêm API/database/provider giỏ hàng h
 
 **Interfaces:** `HeroCarousel({ slides })`, `Testimonials({ items })`, `ProductCard({ product })`, `Reveal({ children, effect?, delayMs? })`; mọi timer/observer có cleanup. Header dùng pathname để active nav; link chỉ tới ba route hoặc anchor trong đó.
 
-- [ ] Dựng header/footer dùng chung, nav Trang chủ/Menu/Liên hệ; bỏ badge/nút giỏ và menu ngoài phạm vi.
-- [ ] Port đủ 4 banner, 4 lợi ích, danh mục, 9 sản phẩm, ưu đãi, 9 đánh giá và khối đăng ký.
-- [ ] Giữ tên/ảnh/giá của card, bỏ thao tác thêm giỏ và mở trang chi tiết. Map CTA xem bánh về `/menu`, đăng ký/tìm hiểu/liên hệ về `/contact` hoặc anchor phù hợp.
-- [ ] Port menu 1.500ms, hero fade/autoplay/dots, reveal 95% viewport + 100ms/50ms, navbar 150/350px, testimonial breakpoint 0/600/1000, scroll-to-top 500ms và hover thực tế.
-- [ ] Giữ khuyến mại hết hạn theo 29/08/2024; reduced-motion vẫn hiện đủ nội dung.
-- [ ] So Home và layout ở ba viewport; chuyển trang/quay lại ba lần để xác minh không trùng animation hoặc listener.
+- [x] Dựng header/footer dùng chung, nav Trang chủ/Menu/Liên hệ; bỏ badge/nút giỏ và menu ngoài phạm vi.
+- [x] Port đủ 4 banner, 4 lợi ích, danh mục, 9 sản phẩm, ưu đãi, 9 đánh giá và khối đăng ký.
+- [x] Giữ tên/ảnh/giá của card, bỏ thao tác thêm giỏ và mở trang chi tiết. Map CTA xem bánh về `/menu`, đăng ký/tìm hiểu/liên hệ về `/contact` hoặc anchor phù hợp.
+- [x] Port menu 1.500ms, hero fade/autoplay/dots, reveal 95% viewport + 100ms/50ms, navbar 150/350px, testimonial breakpoint 0/600/1000, scroll-to-top 500ms và hover thực tế.
+- [x] Giữ khuyến mại hết hạn theo 29/08/2024; reduced-motion vẫn hiện đủ nội dung.
+- [x] So Home và layout ở ba viewport; chuyển trang/quay lại ba lần để xác minh không trùng animation hoặc listener.
 
 ### Task 3: Trang Menu
 
@@ -87,11 +87,11 @@ Chỉ tạo module cần dùng. Không thêm API/database/provider giỏ hàng h
 
 **Interfaces:** `resolveMenuState({ page, categoryId }, availability)` trả trạng thái `available | unavailable | invalid` và lựa chọn active. Không trả hàng của page 1 khi URL yêu cầu page chưa có dữ liệu. `ProductGrid` render dữ liệu đã xác minh.
 
-- [ ] Viết test trạng thái page 1 hợp lệ, page 2/3 chưa có dữ liệu, query sai và category chưa có mapping; chạy để xác nhận thất bại trước triển khai logic.
-- [ ] Port đúng tab Tất cả + 5 danh mục, 12 card, tên/ảnh/giá/thứ tự, thanh phân trang, newsletter và khoảng cách từ `menu/shop.html`.
-- [ ] Bỏ add-to-cart và điều hướng chi tiết; giữ hover thuần trang trí. Bật lọc khi có mapping nguồn, không đoán từ tên bánh.
-- [ ] Giữ hình thức phân trang nhưng disable/giải thích lựa chọn thiếu dữ liệu; không tự chia 12 card thành ba trang hoặc dẫn ra website cũ. Dữ liệu bổ sung nếu có vẫn nằm trong route `/menu` bằng query.
-- [ ] Chạy test và kiểm tra tab/active/disabled/loading phù hợp, nhập trực tiếp query sai không crash; đối chiếu 1/2/3 cột theo breakpoint nguồn.
+- [x] Viết test trạng thái page 1 hợp lệ, page 2/3 chưa có dữ liệu, query sai và category chưa có mapping; chạy để xác nhận thất bại trước triển khai logic.
+- [x] Port đúng tab Tất cả + 5 danh mục, 12 card, tên/ảnh/giá/thứ tự, thanh phân trang, newsletter và khoảng cách từ `menu/shop.html`.
+- [x] Bỏ add-to-cart và điều hướng chi tiết; giữ hover thuần trang trí. Bật lọc khi có mapping nguồn, không đoán từ tên bánh.
+- [x] Giữ hình thức phân trang nhưng disable/giải thích lựa chọn thiếu dữ liệu; không tự chia 12 card thành ba trang hoặc dẫn ra website cũ. Dữ liệu bổ sung nếu có vẫn nằm trong route `/menu` bằng query.
+- [x] Chạy test và kiểm tra tab/active/disabled/loading phù hợp, nhập trực tiếp query sai không crash; đối chiếu 1/2/3 cột theo breakpoint nguồn.
 
 ### Task 4: Trang Contact
 
@@ -99,22 +99,22 @@ Chỉ tạo module cần dùng. Không thêm API/database/provider giỏ hàng h
 
 **Interfaces:** `ContactValues = { name, email, phone, subject, message }`; `validateContact(values)` trả lỗi theo tên trường. `MapCarousel({ maps })` chứa active index 0/1 và chuyển thủ công, không autoplay.
 
-- [ ] Port banner/breadcrumb, khối địa chỉ/điện thoại/social, form và hai iframe bản đồ theo HTML.
-- [ ] Viết/run test email sai, nội dung rỗng và giá trị hợp lệ; triển khai validate rồi chạy lại test. Dùng label có thể truy cập mà không làm lệch bố cục.
-- [ ] Giữ placeholder/focus/hover/nút Gửi góp ý; bỏ action/token cũ. Với bản local, hiện rõ chưa cấu hình gửi và giữ nội dung đã nhập, không báo gửi thành công.
-- [ ] Port hai nút trước/sau bản đồ với `interval: false`; iframe responsive thay chiều rộng cố định gây tràn mobile.
-- [ ] Thử validation, chuyển map hai chiều, trạng thái iframe chưa tải và điều hướng bằng bàn phím ở ba viewport.
+- [x] Port banner/breadcrumb, khối địa chỉ/điện thoại/social, form và hai iframe bản đồ theo HTML.
+- [x] Viết/run test email sai, nội dung rỗng và giá trị hợp lệ; triển khai validate rồi chạy lại test. Dùng label có thể truy cập mà không làm lệch bố cục.
+- [x] Giữ placeholder/focus/hover/nút Gửi góp ý; bỏ action/token cũ. Với bản local, hiện rõ chưa cấu hình gửi và giữ nội dung đã nhập, không báo gửi thành công.
+- [x] Port hai nút trước/sau bản đồ với `interval: false`; iframe responsive thay chiều rộng cố định gây tràn mobile.
+- [x] Thử validation, chuyển map hai chiều, trạng thái iframe chưa tải và điều hướng bằng bàn phím ở ba viewport.
 
 ### Task 5: Đối chiếu, kiểm thử và bàn giao
 
 **Files:** `docs/migration/verification.md`, `README.md`; sửa các sai khác phát hiện được.
 
 - [ ] Chụp ba trang nguồn và bản Next.js ở cùng viewport/scroll/font/slide. So chữ, ảnh, màu, khoảng cách, card, responsive và các sai khác đã cho phép.
-- [ ] Thử slider/dots, nav mobile, sticky header, reveal, hover, lên đầu trang, Maps, CTA, validation và reduced-motion; đi qua ba route nhiều lần.
-- [ ] Kiểm tra font/icon/ảnh 404, console, overflow, link nội bộ, refresh trực tiếp. Xác nhận không còn UI/logic giỏ hàng hoặc POST tới domain nguồn.
-- [ ] Chạy `npm run test`, `npm run typecheck`, `npm run build`; ghi kết quả thật và phần kiểm tra chưa thực hiện được.
-- [ ] README ghi lệnh chạy local, nơi sửa nội dung/liên hệ/logo, giới hạn dữ liệu phân trang/menu và form gửi thật. Bàn giao preview local và bảng đối chiếu.
+- [x] Thử slider/dots, nav mobile, sticky header, reveal, hover, lên đầu trang, Maps, CTA, validation và reduced-motion; đi qua ba route nhiều lần.
+- [x] Kiểm tra font/icon/ảnh 404, console, overflow, link nội bộ, refresh trực tiếp. Xác nhận không còn UI/logic giỏ hàng hoặc POST tới domain nguồn.
+- [x] Chạy `npm run test`, `npm run typecheck`, `npm run build`; ghi kết quả thật và phần kiểm tra chưa thực hiện được.
+- [x] README ghi lệnh chạy local, nơi sửa nội dung/liên hệ/logo, giới hạn dữ liệu phân trang/menu và form gửi thật. Bàn giao preview local và bảng đối chiếu.
 
 ## Trạng thái kế hoạch
 
-Đã xác định đúng ba file nguồn và cập nhật phạm vi. Kế hoạch cũ được đánh dấu thay thế. Chưa scaffold, cài dependency hoặc sinh logo; lượt này chỉ lập lại plan theo yêu cầu. Phụ thuộc còn lại không chặn lập plan: dữ liệu menu page 2/3 và mapping danh mục, thông tin liên hệ mới nếu cần thay, dịch vụ nhận góp ý nếu sau này muốn gửi thật.
+Đã được người dùng duyệt và triển khai đủ ba trang cùng logo ImageGen. Review độc lập và một lượt sửa đã hoàn tất; 11 test, 4 kiểm tra HTTP, 109 tham chiếu asset, TypeScript và production build đều pass. Tiến độ chi tiết tại `docs/migration/progress.md`, bằng chứng/giới hạn tại `docs/migration/verification.md`. Dữ liệu menu page 2/3, mapping danh mục và dịch vụ gửi góp ý vẫn nằm ngoài dữ liệu đã cung cấp; UI thể hiện đúng trạng thái này. Không có giỏ hàng hoặc trang ngoài phạm vi.

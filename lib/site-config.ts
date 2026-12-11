@@ -1,8 +1,9 @@
 import source from '@/data/source.json';
 
 export const siteConfig = {
-  name: 'Vân Anh Cake',
-  logo: '/brand/logo.png',
+  name: 'Quán Cậu Nem',
+  logo: '/brand/logo.png?v=quan-cau-nem',
+  favicon: '/brand/favicon.png?v=quan-cau-nem',
   nav: [{ href: '/', label: 'Trang chủ' }, { href: '/menu', label: 'Menu' }, { href: '/contact', label: 'Liên hệ' }],
   // Contact details retained from the supplied snapshots; replace here with your business details.
   email: 'odouceurs@gmail.com',
