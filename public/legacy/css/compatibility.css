@@ -19,9 +19,13 @@ main { display: block; }
 .react-hero { overflow: hidden; }
 .react-hero .react-slide { position: absolute !important; inset: 0; width: 100%; opacity: 0; visibility: hidden; transition: opacity 1s ease, visibility 1s; }
 .react-hero .react-slide.is-active { opacity: 1; visibility: visible; z-index: 1; }
-.react-hero .col-banner { max-width: 100%; }
+.react-hero .col-banner { flex: 0 1 100%; width: 100%; min-width: 0; max-width: 100%; margin-inline: auto; text-align: center; }
 .owl-carousel.home-slider .slider-item .font-res, .owl-carousel.home-slider .slider-item .font-sub { color: #fff; font-family: 'Amatic SC', cursive; line-height: 1.3; font-weight: 400; }
 .owl-carousel.home-slider .slider-item .font-sub { color: #fff; }
+.owl-carousel.home-slider.react-hero .slider-item .font-res { font-size: clamp(2.5rem, 6vw, 7rem) !important; line-height: 1.2; }
+.owl-carousel.home-slider.react-hero .slider-item .font-sub { font-size: clamp(1.125rem, 2.3vw, 2.5rem) !important; }
+.react-hero .font-res, .react-hero .font-sub { width: 100%; max-width: 100%; margin-inline: auto; white-space: normal; text-align: center; text-wrap: balance; }
+.react-hero .hero-actions { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
 .react-hero .hero-text-enter { animation: fadeInUp 1s both; }
 .react-hero .owl-dots { z-index: 3; }
 .owl-carousel .owl-dot { border: 0; padding: 0; cursor: pointer; }

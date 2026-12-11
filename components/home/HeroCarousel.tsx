@@ -16,9 +16,9 @@ export default function HeroCarousel() {
       {source.slides.map((slide, index) => <div key={slide.image} className={`slider-item react-slide ${index === active ? 'is-active' : ''}`} style={{ backgroundImage: `url("${slide.image}")` }} aria-hidden={index !== active} inert={index !== active}>
         <div className="overlay" /><div className="container"><div className="row slider-text justify-content-center align-items-center">
           <div className={`col-banner text-center ${index === active ? 'hero-text-enter' : ''}`}>
-            {index === 0 ? <h1 className="mb-2 text-nowrap font-res">{slide.title}</h1> : <h2 className="mb-2 text-nowrap font-res">{slide.title}</h2>}
-            <h2 className="mb-2 text-nowrap font-sub">{slide.subtitle}</h2>
-            <div><Link href="/menu" className="btn btn-primary mr-1">Xem menu</Link><Link href="/contact" className="btn btn-primary ml-1">Tìm hiểu thêm</Link></div>
+            {index === 0 ? <h1 className="mb-2 font-res">{slide.title}</h1> : <h2 className="mb-2 font-res">{slide.title}</h2>}
+            <h2 className="mb-2 font-sub">{slide.subtitle}</h2>
+            <div className="hero-actions"><Link href="/menu" className="btn btn-primary">Xem menu</Link><Link href="/contact" className="btn btn-primary">Tìm hiểu thêm</Link></div>
           </div>
         </div></div>
       </div>)}
