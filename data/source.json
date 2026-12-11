@@ -1,0 +1,280 @@
+{
+  "slides": [
+    {
+      "image": "/legacy/img/home/bg-1.webp",
+      "title": "Tiệm bánh Pháp dịu dàng",
+      "subtitle": "Cuộc dạo chơi cùng hương vị và màu sắc"
+    },
+    {
+      "image": "/legacy/img/home/bg-2.webp",
+      "title": "Món quà yêu thích cho sinh nhật",
+      "subtitle": "Nhiều lựa chọn hấp dẫn"
+    },
+    {
+      "image": "/legacy/img/home/bg-3.webp",
+      "title": "bữa sáng Pháp đầy năng lượng",
+      "subtitle": "70k cho 1 cafe và 1 croissant"
+    },
+    {
+      "image": "/legacy/img/home/bg-4.webp",
+      "title": "nguyên liệu cao cấp, chất lượng tươi ngon nhất",
+      "subtitle": "Bánh tươi ngon hàng ngày"
+    }
+  ],
+  "services": [
+    {
+      "icon": "flaticon-cakes",
+      "title": "Lựa chọn phong phú",
+      "text": "Gần 40 loại bánh tươi hàng ngày"
+    },
+    {
+      "icon": "flaticon-cake",
+      "title": "Bánh tươi ngon",
+      "text": "Bánh sản xuất tươi hàng ngày"
+    },
+    {
+      "icon": "flaticon-food-fruits",
+      "title": "Nguyên liệu tốt nhất",
+      "text": "Nguyên liệu nhập khẩu cao cấp"
+    },
+    {
+      "icon": "flaticon-chill",
+      "title": "Cửa hàng sang trọng ấm cúng",
+      "text": "Chỗ ngồi trong nhà, ngoài sân thoải mái"
+    }
+  ],
+  "categories": [
+    {
+      "image": "/legacy/img/client/shop/1778571064_35.png",
+      "label": "BÁNH NƯỚNG"
+    },
+    {
+      "image": "/legacy/img/client/shop/1721989305_DSC08500.jpg",
+      "label": "BÁNH SINH NHẬT (Vui lòng đặt trước ít nhất 24H) Đơn đặt hàng chỉ đặt thành công khi có nhân viên liên hệ xác nhận qua zalo hoặc số điện thoại."
+    },
+    {
+      "image": "/legacy/img/client/shop/product-22.webp",
+      "label": "COMBO- PROMOTION"
+    },
+    {
+      "image": "/legacy/img/client/shop/1721998816_z4594305871476_5f6b637fcd6ad096c4f0c199f8728f73.jpg",
+      "label": "BÁNH SỰ KIỆN (Vui lòng liên hệ trực tiếp)"
+    }
+  ],
+  "homeProducts": [
+    {
+      "id": "66",
+      "name": "TIRAMISU ESPRESSO",
+      "image": "/legacy/img/client/shop/1778571064_35.png",
+      "priceText": "70.200đ"
+    },
+    {
+      "id": "64",
+      "name": "CROISSANT MACHA",
+      "image": "/legacy/img/client/shop/1778571124_36.png",
+      "priceText": "74.520đ"
+    },
+    {
+      "id": "63",
+      "name": "BÁNH HAMBURGER (Giá của 10 miếng)",
+      "image": "/legacy/img/client/shop/1721998816_z4594305871476_5f6b637fcd6ad096c4f0c199f8728f73.jpg",
+      "priceText": "410.400đ"
+    },
+    {
+      "id": "62",
+      "name": "CÁC LOẠI TAPAS (Giá của 20 miếng)",
+      "image": "/legacy/img/client/shop/1721998652_z5488531745972_7334616e8cc8357e837b0f7198319394.jpg",
+      "priceText": "734.400đ"
+    },
+    {
+      "id": "61",
+      "name": "BÁNH TART HOA QUẢ",
+      "image": "/legacy/img/client/shop/1721998030_z5488531753919_e80af830ce688ebb8d0cf906b84d2087.jpg",
+      "priceText": "36.720đ"
+    },
+    {
+      "id": "60",
+      "name": "BÁNH MATCHA QUẢ QUÝT NHẬT",
+      "image": "/legacy/img/client/shop/1721989305_DSC08500.jpg",
+      "priceText": "745.200đ"
+    },
+    {
+      "id": "58",
+      "name": "MATCHA YUZU CAKE",
+      "image": "/legacy/img/client/shop/1722075222_DSC08500.jpg",
+      "priceText": "745.200đ"
+    },
+    {
+      "id": "57",
+      "name": "BÁNH SỪNG BÒ TRỨNG MUỐI",
+      "image": "/legacy/img/client/shop/1778571290_43.png",
+      "priceText": "70.200đ"
+    },
+    {
+      "id": "53",
+      "name": "TRUFFLE CHOCOLATE CHANH LEO",
+      "image": "/legacy/img/client/shop/1721989081_truffle.jfif",
+      "priceText": "11.000đ"
+    }
+  ],
+  "menuProducts": [
+    {
+      "id": "66",
+      "name": "TIRAMISU ESPRESSO",
+      "image": "/legacy/img/client/shop/1778571064_35.png",
+      "priceText": "70.200đ"
+    },
+    {
+      "id": "64",
+      "name": "CROISSANT MACHA",
+      "image": "/legacy/img/client/shop/1778571124_36.png",
+      "priceText": "74.520đ"
+    },
+    {
+      "id": "63",
+      "name": "BÁNH HAMBURGER (Giá của 10 miếng)",
+      "image": "/legacy/img/client/shop/1721998816_z4594305871476_5f6b637fcd6ad096c4f0c199f8728f73.jpg",
+      "priceText": "410.400đ"
+    },
+    {
+      "id": "62",
+      "name": "CÁC LOẠI TAPAS (Giá của 20 miếng)",
+      "image": "/legacy/img/client/shop/1721998652_z5488531745972_7334616e8cc8357e837b0f7198319394.jpg",
+      "priceText": "734.400đ"
+    },
+    {
+      "id": "61",
+      "name": "BÁNH TART HOA QUẢ",
+      "image": "/legacy/img/client/shop/1721998030_z5488531753919_e80af830ce688ebb8d0cf906b84d2087.jpg",
+      "priceText": "36.720đ"
+    },
+    {
+      "id": "60",
+      "name": "BÁNH MATCHA QUẢ QUÝT NHẬT",
+      "image": "/legacy/img/client/shop/1721989305_DSC08500.jpg",
+      "priceText": "745.200đ"
+    },
+    {
+      "id": "58",
+      "name": "MATCHA YUZU CAKE",
+      "image": "/legacy/img/client/shop/1722075222_DSC08500.jpg",
+      "priceText": "745.200đ"
+    },
+    {
+      "id": "57",
+      "name": "BÁNH SỪNG BÒ TRỨNG MUỐI",
+      "image": "/legacy/img/client/shop/1778571290_43.png",
+      "priceText": "70.200đ"
+    },
+    {
+      "id": "53",
+      "name": "TRUFFLE CHOCOLATE CHANH LEO",
+      "image": "/legacy/img/client/shop/1721989081_truffle.jfif",
+      "priceText": "11.000đ"
+    },
+    {
+      "id": "52",
+      "name": "TRUFFE CHOCOLA GỪNG",
+      "image": "/legacy/img/client/shop/1721989102_truffle.jfif",
+      "priceText": "11.000đ"
+    },
+    {
+      "id": "51",
+      "name": "VIÊN SOCOLA",
+      "image": "/legacy/img/client/shop/1721989119_truffle.jfif",
+      "priceText": "11.000đ"
+    },
+    {
+      "id": "50",
+      "name": "BROWNIE",
+      "image": "/legacy/img/client/shop/1778571216_37.png",
+      "priceText": "59.400đ"
+    }
+  ],
+  "menuCategories": [
+    {
+      "id": "0",
+      "label": "Tất cả"
+    },
+    {
+      "id": "1",
+      "label": "BÁNH NƯỚNG"
+    },
+    {
+      "id": "2",
+      "label": "BÁNH SINH NHẬT (Vui lòng đặt trước ít nhất 24H) Đơn đặt hàng chỉ đặt thành công khi có nhân viên liên hệ xác nhận qua zalo hoặc số điện thoại."
+    },
+    {
+      "id": "3",
+      "label": "BÁNH HÀNG NGÀY"
+    },
+    {
+      "id": "4",
+      "label": "BÁNH SỰ KIỆN (Vui lòng liên hệ trực tiếp)"
+    },
+    {
+      "id": "5",
+      "label": "COMBO- PROMOTION"
+    }
+  ],
+  "testimonials": [
+    {
+      "image": "/legacy/img/home/person-1.webp",
+      "text": "Bánh ngon, nước tạm được, không gian quán khá xinh nhưng còn hơi nhỏ so với số lượng khách 😹 còn nhiều bánh đáng để thử nên mình sẽ tiếp tục quay lại",
+      "name": "An Nguyên",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-2.webp",
+      "text": "Bánh và nước đều ngon. Mình sử dụng bánh từ cửa hàng đầu tiên ở trần hưng đạo. Sau bao năm chất lượng bánh vẫn oke như vậy. Không gian ở Xuân Diệu rất đẹp",
+      "name": "tt phuong",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-3.webp",
+      "text": "Quán nằm ngay trên mặt đường Xuân Diệu, rộng rãi mà sạch sẽ lắm. Bước vào quán thơm mùi bánh, đa dạng các loại bánh và ấn tượng lắm",
+      "name": "Trang Huyen",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-4.webp",
+      "text": "Bánh ở đây mình ăn từ rất lâu và chất lượng vẫn 10/10 như ngày đầu nhaaa. Không gian mới bên này rộng rãi và phù hợp hơn để tới làm việc ạ.",
+      "name": "Meg_ノグ",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-5.webp",
+      "text": "huhu ăn bánh ở đây ngon xỉu, chuyển ra chỗ mới hơi xa mình 1 tẹo nma vì ngon với rẻ nên vẫn đi xa để ăn",
+      "name": "Thuỳ Trang Nguyễn Thị",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-6.webp",
+      "text": "Không gian rất chill, bánh và các loại đồ uống rất ngon, rất phù hợp để đi date nhé mn",
+      "name": "Anh Đức Nguyễn",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-7.webp",
+      "text": "bánh xinh, ngonn. chỗ ngồi mát mẻ thoải mái, nhân viên siêu nice nhé. có 1 bạn cún bự đáng iu nữa.",
+      "name": "Ngọc Khánh Linh Chế",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-8.webp",
+      "text": "Tiệm bánh ngon, đặc biệt là các loại tart trái cây. Recommend đặt bánh sinh nhật ở đây, vì đc tư vấn rất nhiệt tình và điều chỉnh độ ngọt tuỳ khẩu vị.",
+      "name": "Mít Tơ Quay",
+      "position": "Khánh hàng"
+    },
+    {
+      "image": "/legacy/img/home/person-9.webp",
+      "text": "Cửa hàng sau 19h tối giảm giá 20% bánh ngọt và các loại bánh mì siêu ngon luôn ạ 😳",
+      "name": "Thảo Nguyên Nguyễn",
+      "position": "Khánh hàng"
+    }
+  ],
+  "maps": [
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d232.7036311975898!2d105.83036606164897!3d21.06235132406192!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab28f9e8f5d7%3A0x844f13fb3943b485!2sO'douceurs%20French%20Pastry%20Bakery!5e0!3m2!1svi!2s!4v1720366555184!5m2!1svi!2s",
+    "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d232.77415775795333!2d105.84724958618047!3d21.017214780744045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135ab61974f57b5%3A0x7c2bcd24766beed3!2sO'Douceurs%20Pastry%20Cafe!5e0!3m2!1svi!2s!4v1721642239273!5m2!1svi!2s"
+  ]
+}

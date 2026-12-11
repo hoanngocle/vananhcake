@@ -1,0 +1,68 @@
+/* React replacements for the original plugin-generated DOM. Source styles remain intact. */
+html { scroll-padding-top: 100px; }
+body { overflow-wrap: break-word; overflow-x: clip; }
+main { display: block; }
+.brand-logo { object-fit: contain; }
+.footer-logo { max-width: 100%; height: auto; }
+.navbar .nav-item { position: relative; }
+.navbar .nav-item a { position: relative; }
+.menu-bars { width: 18px; display: inline-flex; flex-direction: column; gap: 3px; margin-right: 4px; vertical-align: middle; }
+.menu-bars i { width: 18px; height: 2px; display: block; background: currentColor; }
+.ftco-navbar-light .navbar-toggler:focus-visible, button:focus-visible, a:focus-visible { outline: 2px solid #a83d42 !important; outline-offset: 4px; }
+.skip-link { position: fixed; z-index: 1000; left: 10px; top: -100px; padding: 10px 20px; color: #fff; background: #a83d42; }
+.skip-link:focus { top: 10px; }
+/* Progressive enhancement: source content stays visible if scripts/observers cannot run. */
+.ftco-animate { opacity: 1; visibility: visible; }
+.ftco-animate.reveal-pending { opacity: 0; visibility: hidden; }
+.ftco-animate.ftco-animated { animation-duration: 1s; animation-fill-mode: both; }
+.owl-carousel.react-hero, .owl-carousel.react-testimonials { display: block; }
+.react-hero { overflow: hidden; }
+.react-hero .react-slide { position: absolute !important; inset: 0; width: 100%; opacity: 0; visibility: hidden; transition: opacity 1s ease, visibility 1s; }
+.react-hero .react-slide.is-active { opacity: 1; visibility: visible; z-index: 1; }
+.react-hero .col-banner { max-width: 100%; }
+.owl-carousel.home-slider .slider-item .font-res, .owl-carousel.home-slider .slider-item .font-sub { color: #fff; font-family: 'Amatic SC', cursive; line-height: 1.3; font-weight: 400; }
+.owl-carousel.home-slider .slider-item .font-sub { color: #fff; }
+.react-hero .hero-text-enter { animation: fadeInUp 1s both; }
+.react-hero .owl-dots { z-index: 3; }
+.owl-carousel .owl-dot { border: 0; padding: 0; cursor: pointer; }
+.owl-carousel.home-slider .owl-dots .owl-dot { display: inline-block; }
+.category-wrap, .category-wrap-2 { position: relative; isolation: isolate; }
+.category-image { position: absolute; inset: 0; z-index: -2; background-position: center; background-size: cover; background-repeat: no-repeat; }
+.category-wrap-2 .overlaya { z-index: -1; }
+.category-wrap-2 > .text { position: relative; }
+.product .prod-title { color: inherit; }
+.testimonials-window { overflow: hidden; }
+.testimonials-track { display: flex; gap: 30px; will-change: transform; }
+.testimonials-item { min-width: 0; flex: 0 0 calc((100% - (var(--visible-count) - 1) * 30px) / var(--visible-count)); }
+.react-testimonials .user-img { background-position: center; background-size: cover; }
+.product-category .category-unavailable { display: inline-block; padding: 5px 20px; color: #e26968; border-radius: 5px; cursor: not-allowed; }
+.block-27 .disabled span { color: #9c9c9c; cursor: not-allowed; }
+.menu-availability-note { max-width: 600px; margin: 16px auto 0; font-size: 14px; }
+.contact-form { width: 100%; scroll-margin-top: 100px; }
+.form-control[aria-invalid='true'] { border-color: #b03939 !important; }
+.field-error { color: #a42d2d; font-size: 14px; margin: 5px 0 0; }
+.form-notice { font-size: 15px; color: #6c4b29; border-left: 3px solid #fac623; padding-left: 12px; }
+.contact-section .info { width: 100%; }
+.contact-submit:hover { color: #a83d42 !important; }
+.map-carousel iframe { width: 100%; max-width: 100%; display: block; }
+.map-carousel .carousel-control-prev, .map-carousel .carousel-control-next { background: none; border: 0; cursor: pointer; }
+.map-carousel .carousel-item.active { animation: fadeIn 300ms ease; }
+.mouse-icon { padding: 0; display: flex; justify-content: center; align-items: center; }
+.mouse-wheel { display: block; }
+.newsletter-button:hover { animation: pulse 1s; }
+.ftco-footer-social li > .ftco-animate { display: block; }
+.ftco-footer .block-23 p a { display: inline; }
+@keyframes testimonial-slide { from { opacity: .5; transform: translateX(15px); } to { opacity: 1; transform: translateX(0); } }
+@media (max-width: 767.98px) {
+  .category-wrap-2 { min-height: 300px; margin-bottom: 24px; }
+  .map-carousel { margin-top: 30px; }
+  .contact-section .info { margin-bottom: 20px; }
+  .contact-form.p-5 { padding: 24px !important; }
+  .hero .font-res { white-space: normal !important; }
+  .hero .font-sub { white-space: normal !important; }
+  .ftco-footer-social { display: flex; flex-wrap: wrap; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-delay: 0ms !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+  .ftco-animate, .ftco-animate.reveal-pending, .scaleL, .scaleR { opacity: 1; visibility: visible; transform: none; }
+}
